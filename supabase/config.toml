@@ -1,0 +1,10 @@
+project_id = "khnwwztgusgabymmluul"
+
+[functions.instagram-harvester]
+verify_jwt = false
+
+[functions.get-flagged-reels]
+verify_jwt = false
+
+[functions.export-reels]
+verify_jwt = false
